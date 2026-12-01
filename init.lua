@@ -1020,6 +1020,9 @@ do
   -- require 'kickstart.plugins.autopairs'
   require 'kickstart.plugins.neo-tree'
 
+  vim.opt.termguicolors = true
+  require 'kickstart.plugins.bufferline'
+
   -- NOTE: You can add your own plugins, configuration, etc. in `lua/custom/plugins/*.lua`.
   --
   -- For independent modules, uncomment the convenience loader:
