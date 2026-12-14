@@ -1038,7 +1038,6 @@ do
 
   vim.opt.termguicolors = true
   require 'kickstart.plugins.bufferline'
-  require 'kickstart.plugins.render_markdown'
   require 'kickstart.plugins.schemastore'
 
   -- NOTE: You can add your own plugins, configuration, etc. in `lua/custom/plugins/*.lua`.
